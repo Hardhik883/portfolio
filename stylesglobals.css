@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------- GLOBAL RESET ---------------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #ffffff;
+  color: #1A1A1A;
+}
+
+/* ---------------- DARK MODE ---------------- */
+.dark body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* ---------------- TYPOGRAPHY ---------------- */
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+p {
+  line-height: 1.75;
+}
+
+/* ---------------- LINKS ---------------- */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------------- SECTION OFFSET ---------------- */
+section {
+  scroll-margin-top: 96px;
+}
+
+/* ---------------- ICON FIX ---------------- */
+i {
+  line-height: 1;
+}
+
+/* ---------------- SELECTION ---------------- */
+::selection {
+  background-color: #007FFF;
+  color: #ffffff;
+}
